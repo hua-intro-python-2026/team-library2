@@ -7,4 +7,5 @@ def total_late_fees(loans, allowed_days):
     for loan in loans:
         late_days = max(0, loan["days_kept"] - allowed_days)
         fee = min(late_days * 0.20, 5.00)
+        total += fee
     return round(total, 2)
